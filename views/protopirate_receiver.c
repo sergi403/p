@@ -546,7 +546,7 @@ ProtoPirateReceiver* protopirate_view_receiver_alloc(bool auto_save) {
             model->list_offset = 0;
             model->history_item = 0;
             model->rssi = -127.0f;
-            model->external_radio = true;
+            model->external_radio = false;
             model->lock = ProtoPirateLockOff;
             model->lock_count = 0;
             model->auto_save = auto_save;
